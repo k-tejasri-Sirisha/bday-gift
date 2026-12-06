@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root{--pink:#ff70b7;--deep:#48145e;--plum:#351044;--cream:#fff8fd;--lav:#ead7ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:#4b1a55;background:#fff4fb}
+button,a{font:inherit}
+button{cursor:pointer}
+.hidden{display:none!important}
+.progress{position:fixed;z-index:50;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#ff70b7,#a56bff)}
+.section-bg{position:relative;background-size:cover;background-position:center;background-repeat:no-repeat;isolation:isolate}
+.section-inner{position:relative;z-index:1;width:min(1120px,92%);margin:auto;padding:76px 0;text-align:center}
+.section-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(35,8,54,.55),rgba(60,13,70,.25))}
+.light-overlay{background:linear-gradient(135deg,rgba(255,244,252,.10),rgba(255,232,248,.08))}
+.surprise .section-inner,.memories .section-inner,.story .section-inner,.reasons .section-inner,.letter-section .section-inner,.welcome .section-inner{background:rgba(255,250,255,.88);border:1px solid rgba(255,255,255,.9);border-radius:26px;padding:clamp(28px,5vw,58px);margin-top:42px;margin-bottom:42px;box-shadow:0 12px 38px rgba(76,25,75,.16);backdrop-filter:blur(2px)}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:'Playfair Display',Georgia,serif}
+h2{font-size:clamp(2rem,4vw,3.3rem);margin-bottom:14px;color:#8d176e;text-shadow:0 2px 18px #fff}
+h3{font-size:1.45rem}
+.lead{max-width:760px;margin:12px auto 20px;line-height:1.8;font-size:1.08rem}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:700;color:#9b3c83}
+.closing-line{font-weight:700;margin:30px auto 0}
+.pill-link,.glow-button{display:inline-block;border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(110deg,#9c32b4,#e84caa);color:white;text-decoration:none;font-weight:700;box-shadow:0 8px 28px #d75bb877;transition:.25s}
+.pill-link:hover,.glow-button:hover{transform:translateY(-3px);box-shadow:0 10px 32px #d75bb8aa}
+.opening{min-height:100vh;display:grid;place-items:center;text-align:center;color:white;background-image:url('assets/backgrounds/starry-sky.webp');overflow:hidden}
+.opening-shade{position:absolute;inset:0;background:rgba(0,0,0,.12)}
+.opening-content{position:relative;z-index:2;padding:28px;width:min(720px,92%)}
+.opening .eyebrow{color:#ffd8f1}
+.opening h1{font-size:clamp(2.7rem,7vw,5rem);margin:8px 0;color:#fff;text-shadow:0 0 24px #ff77db}
+.opening-message{font-size:clamp(1.05rem,2.5vw,1.4rem);line-height:1.9;text-shadow:0 2px 10px #160021}
+.hand-button{border:1px solid #ffb9f5;background:#e94bdf2b;color:white;border-radius:50%;width:86px;height:86px;font-size:2.5rem;margin-top:12px;box-shadow:0 0 28px #ff69e8;animation:pulse 1.8s infinite}
+.tap-note{font-size:.85rem;letter-spacing:1px}
+.sparkle{position:absolute;color:#fff;font-size:2rem;animation:twinkle 2s infinite alternate}.s1{top:16%;left:13%}.s2{right:14%;top:23%}.s3{bottom:14%;right:22%}
+.welcome{min-height:78vh;background-image:url('assets/backgrounds/pink-purple-watercolor.webp');display:grid;place-items:center}
+.welcome-inner{max-width:850px}
+.welcome h2{font-size:clamp(2.5rem,6vw,4.5rem);color:#a31a83}
+.welcome h3{color:#59115f}
+.surprise{background-image:url('assets/backgrounds/pink-purple-watercolor.webp')}
+.memories{background-image:url('assets/backgrounds/pink-purple-watercolor.webp')}
+.story{background-image:url('assets/backgrounds/pink-purple-watercolor.webp')}
+.reasons{background-image:url('assets/backgrounds/pink-purple-watercolor.webp')}
+.birthday{background-image:url('assets/backgrounds/birthday-gifts.webp');color:white}
+.birthday .section-overlay,.final .section-overlay{background:linear-gradient(90deg,rgba(25,5,46,.70),rgba(38,6,60,.38))}
+.birthday h2,.final h2{color:#fff}
+.birthday .eyebrow,.final .eyebrow{color:#ffd3f0}
+.reveal-card,.letter-paper{width:min(760px,94%);margin:28px auto 0;padding:30px;border:1px solid #fff;background:#fff7f2ed;border-radius:22px;box-shadow:0 14px 45px #63205030;line-height:1.8}
+.reveal-card h3{font-family:'Playfair Display',serif;color:#9b287d}
+.telugu-line{font-weight:700;color:#9c247b}
+.memory-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:35px}
+.polaroid{margin:0;background:#fff;padding:12px 12px 18px;box-shadow:0 9px 24px #63205025;transform:rotate(var(--tilt,0deg));transition:.25s}
+.polaroid:nth-child(odd){--tilt:-2deg}.polaroid:nth-child(even){--tilt:2deg}
+.polaroid:hover{transform:translateY(-8px) rotate(0) scale(1.03)}
+.polaroid img{width:100%;height:190px;object-fit:cover;background:#f4d8ed;border-radius:2px}
+.polaroid figcaption{font-family:'Playfair Display',serif;font-size:.88rem;margin-top:12px;line-height:1.45}
+.chapter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.chapter{background:#fff8f5e8;border:1px solid #f4c2df;border-radius:18px;padding:24px 18px;box-shadow:0 8px 22px #672a5020}
+.chapter span{color:#ad3b93;font-weight:700;font-size:.85rem}
+.chapter h3{font-family:'Playfair Display',serif;color:#81236e;margin:12px 0}
+.chapter p{line-height:1.65;margin:0}
+.reason-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;margin:35px 0}
+.reason-card{min-height:170px;border:1px solid #f5a9d2;border-radius:48% 48% 45% 45%;background:#fff0f8eF;color:#b52c86;font-family:Georgia,serif;font-size:2.4rem;padding:18px;box-shadow:0 8px 24px #7e2d5b20;transition:.25s}
+.reason-card span{display:block;font-size:1rem;line-height:1.45;font-weight:700;color:#69245f;margin-top:10px}
+.reason-card:hover,.reason-card.revealed{transform:translateY(-8px) rotate(-2deg);background:#ffe0f1}
+.birthday-inner{padding:42px 24px 56px;margin-top:34px;margin-bottom:34px;max-width:760px;background:rgba(255,248,253,.84);border:1px solid rgba(255,255,255,.9);border-radius:28px;box-shadow:0 12px 38px rgba(52,10,58,.20);backdrop-filter:blur(2px);color:#57204f}.birthday-inner h2{color:#8d176e;text-shadow:none}.birthday-inner .eyebrow{color:#9b3c83}.birthday-inner .lead{color:#57204f}.birthday-inner .wish-message{color:#8d176e}
+.cake{width:240px;margin:48px auto 24px;position:relative;height:190px}
+.cake-base{position:absolute;bottom:20px;left:10px;width:220px;height:105px;border-radius:16px 16px 22px 22px;background:linear-gradient(#ffb1d6 0 18%,#fff0f7 18% 100%);box-shadow:inset 0 -10px #ed85bb,0 12px 25px #13001c55}
+.cake-top{position:absolute;bottom:112px;left:10px;width:220px;height:30px;border-radius:50%;background:#fff0f7;border:5px solid #ffb2d8}
+.icing{position:absolute;bottom:93px;left:15px;width:210px;height:25px;border-radius:0 0 18px 18px;background:#fff0f7;z-index:2}
+.cake-plate{position:absolute;bottom:8px;left:0;width:240px;height:18px;border-radius:50%;background:#f7b6dd;box-shadow:0 5px 12px #13001c44}
+.candles{position:absolute;z-index:3;bottom:140px;left:45px;display:flex;gap:24px}
+.candle{height:48px;width:9px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 6px,#ff79b9 6px 11px);position:relative}
+.candle i{position:absolute;left:1px;top:-18px;width:7px;height:15px;border-radius:50% 50% 50% 0;transform:rotate(45deg);background:#ffe27b;box-shadow:0 0 15px #ffbd4b;animation:flame .55s infinite alternate}
+.cake.blown .candle i{display:none}
+.wish-message{font-size:1.25rem;font-weight:700;color:#ffe4f6;min-height:32px;margin-top:18px}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.confetti span{position:absolute;top:-20px;width:9px;height:14px;background:#ff85c5;animation:fall 2.8s linear forwards}
+.letter-section{background-image:url('assets/backgrounds/pink-purple-watercolor.webp')}
+.letter-paper{text-align:left;font-family:'Playfair Display',Georgia,serif;font-size:1.05rem}
+.final{min-height:90vh;display:grid;place-items:center;background-image:url('assets/backgrounds/birthday-gifts.webp');color:white}
+.final-inner{max-width:800px;background:rgba(35,8,54,.72);border:1px solid rgba(255,255,255,.35);border-radius:28px;padding:48px 30px;box-shadow:0 12px 38px rgba(0,0,0,.25)}
+.final .lead{color:#fff8ff}
+.final-happy{font-size:clamp(2.8rem,7vw,5rem);color:#ffd1e9;text-shadow:0 0 20px #ff70c6}
+footer{text-align:center;padding:22px;background:#2b0d3b;color:#ffe0f3}
+@keyframes pulse{50%{transform:scale(1.09);box-shadow:0 0 42px #ff69e8}}
+@keyframes twinkle{to{opacity:.35;transform:scale(.7)}}
+@keyframes flame{to{transform:rotate(45deg) scale(.8);opacity:.7}}
+@keyframes fall{to{transform:translateY(100vh) rotate(650deg);opacity:0}}
+@media(max-width:900px){.memory-grid{grid-template-columns:repeat(3,1fr)}.chapter-grid{grid-template-columns:repeat(2,1fr)}.reason-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.section-inner{padding:58px 0}.opening{background-position:35% center}.opening-content{padding:22px 12px}.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.polaroid{padding:8px 8px 13px}.polaroid img{height:150px}.polaroid figcaption{font-size:.78rem}.chapter-grid{grid-template-columns:1fr}.reason-grid{grid-template-columns:repeat(2,1fr);gap:10px}.reason-card{min-height:145px}.reason-card span{font-size:.9rem}.lead{font-size:1rem}.reveal-card,.letter-paper{padding:22px 18px}.welcome{background-position:58% center}.memories,.story,.reasons{background-position:center}}
+
+@media(max-width:600px){.surprise .section-inner,.memories .section-inner,.story .section-inner,.reasons .section-inner,.letter-section .section-inner,.welcome .section-inner{width:94%;padding:26px 16px;margin-top:22px;margin-bottom:22px}.birthday-inner{width:92%;padding:30px 16px;margin-top:22px;margin-bottom:22px}.final-inner{padding:32px 18px}}
+
+
+/* FINAL LAYOUT: one complete phase at a time, with no background photos */
+body{background:#fff7fc;color:#54224f;overflow-x:hidden}
+html{scroll-behavior:smooth}
+.progress{display:none}
+.opening{background-image:none!important;background:#080611;min-height:100svh}
+.opening-shade{background:radial-gradient(ellipse at center,rgba(67,29,91,.28),rgba(0,0,0,.08))}
+.phase-section{display:none!important;min-height:100svh;max-height:none;overflow-y:auto;overflow-x:hidden;align-content:center;background-image:none!important;}
+.phase-section.active{display:grid!important}
+.section-overlay{display:none!important}
+.welcome{background:linear-gradient(145deg,#fff1f8,#f1e6ff 55%,#ffe6f2)!important}
+.surprise{background:linear-gradient(145deg,#fff5fa,#f7eaff)!important}
+.memories{background:linear-gradient(145deg,#fff1f7,#f3eaff)!important}
+.story{background:linear-gradient(145deg,#fff5f9,#f2eaff)!important}
+.reasons{background:linear-gradient(145deg,#ffeff7,#f5eaff)!important}
+.birthday{background:linear-gradient(145deg,#fff0f7,#eee4ff)!important;color:#54224f!important}
+.letter-section{background:linear-gradient(145deg,#fff5fa,#f0e8ff)!important}
+.final{background:linear-gradient(145deg,#301044,#57205e 55%,#25103e)!important;color:#fff!important}
+.birthday .section-overlay,.final .section-overlay{display:none!important}
+.birthday h2{color:#8d176e!important;text-shadow:none!important}
+.birthday .eyebrow{color:#9b3c83!important}
+.birthday .lead{color:#57204f!important}
+.birthday .wish-message{color:#8d176e!important}
+.birthday-inner{background:rgba(255,255,255,.58)!important;border:1px solid #fff!important;backdrop-filter:none!important}
+.final-inner{background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important}
+.section-inner{width:min(1120px,92%);padding:42px 0 28px}
+.continue-button{display:block;margin:28px auto 8px;padding:14px 28px;border:0;border-radius:999px;background:linear-gradient(110deg,#a43db7,#e84caa);color:#fff;font-weight:700;box-shadow:0 7px 22px #c65ab455;transition:transform .2s,opacity .2s}
+.continue-button:hover:not(:disabled){transform:translateY(-3px)}
+.continue-button:disabled{opacity:.38;cursor:not-allowed;box-shadow:none}
+.continue-button span{font-size:1.2em;margin-left:8px}
+.reason-card span{pointer-events:none}
+@media(max-width:600px){.phase-section{min-height:100svh}.section-inner{padding:30px 0 20px}.continue-button{margin-top:22px;width:min(92%,340px)}}
+.reason-card span{opacity:0;transition:opacity .25s ease}
+.reason-card.revealed span{opacity:1}
+
+
+/* FINAL FIX: opening message appears only after four seconds */
+.opening-content{
+  opacity:0;
+  visibility:hidden;
+  transition:opacity 1s ease, visibility 1s ease;
+}
+.opening-content.message-visible{
+  opacity:1;
+  visibility:visible;
+}
+.back-button{
+  cursor:pointer;
+  margin-top:16px;
+}
